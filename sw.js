@@ -1,5 +1,5 @@
 // オフラインでも開けるようにファイルを端末に保存しておく
-const CACHE = 'hw2check-6254e78f58-zm1';
+const CACHE = 'hw2check-6254e78f58-zm2';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icon-180.png', './icon-192.png', './icon-512.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES.map(u => new Request(u, { cache: 'reload' })))).then(() => self.skipWaiting()));
